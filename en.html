@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<link rel="alternate" hreflang="ko" href="index.html">
+<title>Roadnote privacy policy</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0 auto;background:#fcfbf9;color:#232427;font:17px/1.8 system-ui,-apple-system,sans-serif;max-width:780px;padding:24px clamp(22px,5vw,60px) 64px;overflow-wrap:anywhere;word-break:keep-all}
+nav{display:flex;align-items:center;justify-content:space-between;padding:8px 0 20px;border-bottom:1px solid #dededb}
+strong{letter-spacing:.16em;font-size:15px}strong:before{content:"";display:inline-block;background:#ed562f;width:.7em;height:.7em;border-radius:50%;margin-right:.6em}
+h1{font-size:clamp(28px,5vw,42px);letter-spacing:-.04em;line-height:1.3;margin:46px 0 8px}
+h1+p{color:#56585b;font-size:14px;margin-top:0;margin-bottom:34px}
+h2{font-size:22px;line-height:1.45;margin:38px 0 10px;letter-spacing:-.025em}
+p{margin:10px 0 16px}a{color:#963618;text-underline-offset:.2em}
+@media(prefers-color-scheme:dark){body{background:#151719;color:#edece7}a{color:#ffa17a}h1+p{color:#b7b7b7}nav{border-color:#3b3f42}}
+</style></head>
+<body><nav><strong>ROADNOTE</strong><a lang="ko" href="index.html">한국어</a></nav>
+<main>
+<h1>Roadnote privacy policy</h1>
+<p>Effective December 20, 2026 · Roadnote 0.9.0 (kr.roadnote.dash)</p>
+<p>This policy covers the Roadnote Android app. It has no accounts, advertising SDKs or usage analytics. Roadnote does not send video, audio or analysis records to the developer and does not sell personal data.</p>
+<h2>Camera and background recording</h2>
+<p>Framing preview shows the rear camera view without saving video or sound. When you start a driving or parking session, Roadnote records the road ahead and the recording time. A foreground service may continue recording video and any audio you have enabled while you use another app or turn off the screen. Stop in the app or from the ongoing notification. Android notification settings can affect whether the notification is visible. Roadnote does not access GPS or contacts.</p>
+<h2>Optional microphone recording</h2>
+<p>By default, driving mode asks to record sound. Audio is off by default in parking mode, including long stays. Roadnote remembers your choice for each mode separately. Audio recording requires your agreement to the in-app microphone notice and Android microphone permission. You can record video with the microphone off.</p>
+<p>With the microphone on, Roadnote can capture conversations and other sounds in and around the vehicle. It stores AAC audio in the MP4 video on your device or selected SD card. Switching the microphone on or off during recording starts a new MP4. It does not change audio in earlier files. Tell people before recording and obtain any necessary consent.</p>
+<h2>Parking monitoring and driving protection</h2>
+<p>On-device analysis checks for objects such as people and vehicles. Accelerometer readings help detect impacts. The app can save the event type, time, estimated impact level, scene labels and protection state beside the video. It does not identify people by face or vehicle registration. Camera exposure, battery, device temperature and storage information are used locally to adjust recording quality and power use.</p>
+<h2>Storage and deletion</h2>
+<p>Recordings and imported files are stored in app-specific storage on the device or selected SD card. Images may include other people or vehicle plates. Keep files secure. The oldest unprotected clips are removed first when the storage limit or free-space threshold is reached. A duration target does not guarantee retention. Protected clips are excluded from automatic removal until you unlock them. The storage guide lets you review the count and remove unrecoverable fragments.</p>
+<p>Open a clip in the library, remove protection if needed, and delete it to erase the video, its audio and associated analysis. Settings and consent choices stay on the device. You can revoke camera or microphone permission or clear app data in Android settings. Uninstalling can remove app-specific data including protected videos. Check disconnected SD cards and exported copies separately. App data and recordings are excluded from Android automatic backup.</p>
+<h2>Optional remote alerts</h2>
+<p>Remote alerts are off by default. If you opt in, the app sends the selected event or test type, time and a random subscription topic via HTTPS to ntfy LLC&#x27;s public ntfy.sh service. No footage, images, audio, location or raw accelerometer data are sent. Anyone who knows the topic can read or publish alerts. Transport is encrypted, but the service can see messages. Keep the topic private. Choosing Copy puts the topic on the system clipboard.</p>
+<p>ntfy caches messages for delivery for 12 hours by default. It logs request details including the IP address, URL containing the topic, time and response status. Its published policy gives maximum retention periods of 60 days for server logs and 14 days for database backups. Delivery may involve Google or Apple push infrastructure depending on the receiving app. Disable alerts or rotate the topic in parking alert settings to stop new sends to the previous topic. Requests already in flight, server logs and delivered copies cannot be recalled from Roadnote. For provider retention and deletion requests see <a href="https://docs.ntfy.sh/privacy/">https://docs.ntfy.sh/privacy/</a> .</p>
+<h2>Export and contact</h2>
+<p>Roadnote exports the original MP4 or a JPG image to the destination you choose in the Android file picker. The MP4 includes any recorded audio. A JPG contains no audio. Cloud providers you select may sync exported files. External tools process copies according to their own terms.</p>
+<p>For privacy questions, use the developer email under App support on Roadnote&#x27;s Google Play listing. You do not need to include any footage or topic name to ask a question. We update the effective date and the in-app notice when this policy changes.</p>
+</main></body></html>
